@@ -59,6 +59,11 @@ About 93% accuracy at 0 dB SNR and 99-100% from 2 dB upwards.
     pip install numpy matplotlib scikit-learn torch streamlit
     python train.py
     python -m streamlit run app.py
+## Author
+
+**Nimish Gaikwad**
+
+Electronics and Telecommunication Engineering
 
 <p align="center">
 <picture>
