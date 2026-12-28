@@ -1,16 +1,12 @@
 <!-- readme-templates:project -->
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-hero-dark.svg">
-  <img alt="automatic-modulation-classification: CNN built with PyTorch that classifies BPSK, QPSK, 8PSK and 16QAM from simulated noisy I/Q signals, with a Streamlit demo. A rocket launch drawn like a long-exposure photograph, its trail curving over water. First command: git clone https://github.com/nimishgaikwad456-ops/automatic-modulation-classification.git" src="./assets/liftoff-hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/block-party-hero-dark.svg">
+  <img alt="automatic-modulation-classification: CNN built with PyTorch that classifies BPSK, QPSK, 8PSK and 16QAM from simulated noisy I/Q signals, with a Streamlit demo. The name is built from bricks beside a blocky street concert, with a host on stage, an equaliser wall and a jumping crowd. 0 stars, 0 forks." src="./assets/block-party-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>automatic-modulation-classification</b> · CNN built with PyTorch that classifies BPSK, QPSK, 8PSK and 16QAM from simulated noisy I/Q signals, with a Streamlit demo.</p>
-
-```bash
-git clone https://github.com/nimishgaikwad456-ops/automatic-modulation-classification.git
-```
 
 <p align="center"><a href="#project-overview">Project overview</a> · <a href="#installation">Installation</a> · <a href="#technologies-used">Technologies used</a> · <a href="#project-structure">Project structure</a></p>
 
@@ -22,8 +18,8 @@ A 1D CNN in PyTorch that identifies BPSK, QPSK, 8PSK and 16QAM from simulated no
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-plan-dark.svg">
-  <img alt="The flight plan for installing: Clone (Get the code)." src="./assets/liftoff-plan-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/block-party-install-dark.svg">
+  <img alt="The install steps as an obstacle course: Clone (Get the code)." src="./assets/block-party-install-light.svg" width="100%">
 </picture>
 </p>
 
@@ -67,7 +63,7 @@ Electronics and Telecommunication Engineering
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-orbit-dark.svg">
-  <img alt="Now go build something." src="./assets/liftoff-orbit-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/block-party-encore-dark.svg">
+  <img alt="The whole crowd waving goodbye. Badge unlocked: You stayed for the encore." src="./assets/block-party-encore-light.svg" width="100%">
 </picture>
 </p>
